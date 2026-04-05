@@ -31,7 +31,7 @@ A modern and visually appealing finance dashboard built using HTML, CSS, and Jav
 
 ## 🌐 Live Demo
 
-(Will be added soon)
+https://nikhiltiwari-hub.github.io/finance-dashboard-ui
 
 ---
 
